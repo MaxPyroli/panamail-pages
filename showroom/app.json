@@ -1,0 +1,46 @@
+{
+  "slug": "desk-mail",
+  "name": "Desk Mail",
+  "tag": "Windows",
+  "tagline": "Tous tes comptes e-mail dans un seul logiciel, rapide et léger.",
+  "pitch": "Gmail, Outlook ou n'importe quel compte IMAP, réunis dans une seule boîte. Natif sur les PC ARM comme x64.",
+  "accent": "#e8604c",
+  "glow": "#e8604c",
+  "tile": "#e8604c",
+  "format": "window",
+  "chips": ["Windows", "ARM64 et x64"],
+  "hero_hint": "La boîte unifiée et la lecture d'un message",
+  "icon": "icon.png",
+  "links": [],
+  "legal": [],
+  "privacy_page": "index.html",
+  "features": [
+    {
+      "title": "Tous tes comptes",
+      "text": "Une boîte unifiée, ou un compte à la fois avec ses dossiers. Connexion avec Google, avec Microsoft, ou configuration IMAP/SMTP.",
+      "hint": "Les dossiers d'un compte"
+    },
+    {
+      "title": "Écrire et répondre",
+      "text": "Pièces jointes, brouillons enregistrés automatiquement et une signature par compte.",
+      "hint": "La réponse à un message"
+    },
+    {
+      "title": "Retrouver un message",
+      "text": "La recherche répond tout de suite sur les messages déjà sur ton PC, et peut aussi interroger le serveur.",
+      "hint": "Les résultats d'une recherche"
+    },
+    {
+      "title": "Rapide, même hors ligne",
+      "text": "Les messages déjà consultés restent sur ton PC : la liste s'affiche aussitôt, puis se met à jour.",
+      "hint": "La lecture d'un message"
+    }
+  ],
+  "shots": [
+    "01-light.jpg", "01-dark.jpg",
+    "02-light.jpg", "02-dark.jpg",
+    "03-light.jpg", "03-dark.jpg",
+    "04-light.jpg", "04-dark.jpg",
+    "05-light.jpg", "05-dark.jpg"
+  ]
+}
